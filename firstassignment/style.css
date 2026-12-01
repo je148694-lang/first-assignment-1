@@ -1,0 +1,25 @@
+body {
+  background-color: #eef3ef;
+  font-family: Verdana, sans-serif;
+  color: #1f2d2a;
+  text-align: center;
+}
+
+img {
+  padding: 10px;
+  border: 3px solid #2f6f5e;
+}
+
+ul, ol {
+  list-style-position: inside;
+}
+
+table {
+  margin: auto;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #1f2d2a;
+  padding: 8px;
+}
